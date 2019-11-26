@@ -3,6 +3,7 @@
 #### [로그인](https://github.com/roeniss/sinsudong-crusher-home/wiki/로그인)
 #### [회원 선호 정보 저장(데이터 모델 서버 연동 진행중 / 미완료)](https://github.com/roeniss/sinsudong-crusher-home/wiki/%ED%9A%8C%EC%9B%90-%EC%84%A0%ED%98%B8-%EC%A0%95%EB%B3%B4-%EC%A0%80%EC%9E%A5)
 #### [회원 선호 정보 조회](https://github.com/roeniss/sinsudong-crusher-home/wiki/%ED%9A%8C%EC%9B%90-%EC%84%A0%ED%98%B8-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+#### [회원 선택 지역 저장](https://github.com/roeniss/sinsudong-crusher-home/wiki/%ED%9A%8C%EC%9B%90-%EC%84%A0%ED%83%9D-%EC%A7%80%EC%97%AD-%EC%A0%80%EC%9E%A5)
+#### [회원 선택 지역 조회](https://github.com/roeniss/sinsudong-crusher-home/wiki/%ED%9A%8C%EC%9B%90-%EC%84%A0%ED%83%9D-%EC%A7%80%EC%97%AD-%EC%A1%B0%ED%9A%8C)
 #### [회원 퍼스널리티 저장](https://github.com/roeniss/sinsudong-crusher-home/wiki/%ED%9A%8C%EC%9B%90-%ED%8D%BC%EC%8A%A4%EB%84%90%EB%A6%AC%ED%8B%B0-%EC%A0%80%EC%9E%A5)
 #### [회원 퍼스널리티 조회](https://github.com/roeniss/sinsudong-crusher-home/wiki/%ED%9A%8C%EC%9B%90-%ED%8D%BC%EC%8A%A4%EB%84%90%EB%A6%AC%ED%8B%B0-%EC%A1%B0%ED%9A%8C)
-#### [회원 선택 지역 조회](https://github.com/roeniss/sinsudong-crusher-home/wiki/%ED%9A%8C%EC%9B%90-%EC%84%A0%ED%83%9D-%EC%A7%80%EC%97%AD-%EC%A1%B0%ED%9A%8C)
