@@ -1,1 +1,1 @@
-#### [아이템 전체 조회](https://github.com/roeniss/sinsudong-crusher-home/wiki/%ED%9A%8C%EC%9B%90-%ED%8D%BC%EC%8A%A4%EB%84%90%EB%A6%AC%ED%8B%B0-%EC%A1%B0%ED%9A%8C)
+#### [아이템 전체 조회](https://github.com/roeniss/sinsudong-crusher-home/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)
