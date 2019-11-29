@@ -1,0 +1,2 @@
+#### [좋아요](https://github.com/roeniss/sinsudong-crusher-home/wiki/%EC%A2%8B%EC%95%84%EC%9A%94)
+#### [좋아요 취소](https://github.com/roeniss/sinsudong-crusher-home/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)
