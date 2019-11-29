@@ -1,1 +1,1 @@
-D
+#### [좋아요](https://github.com/roeniss/sinsudong-crusher-home/wiki/%EC%95%84%EC%9D%B4%ED%85%9C-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)
