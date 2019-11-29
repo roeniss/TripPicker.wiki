@@ -1,2 +1,2 @@
 #### [즐겨찾기](https://github.com/roeniss/sinsudong-crusher-home/wiki/%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0)
-#### [즐겨찾기 취소](https://github.com/roeniss/sinsudong-crusher-home/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)
+#### [즐겨찾기 취소](https://github.com/roeniss/sinsudong-crusher-home/wiki/%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0-%EC%B7%A8%EC%86%8C)
